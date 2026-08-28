@@ -1,0 +1,47 @@
+version: 2
+
+models:
+  - name: dim_ptw_class
+    columns:
+      - name: ptw_class_key
+        tests: [unique, not_null]
+      - name: ptw_type
+        tests:
+          - accepted_values:
+              arguments:
+                values: [motorcycle, scooter, moped, tricycle, unknown_ptw]
+
+  - name: fct_ptw_involvements
+    description: One row per PTW vehicle involved in an accident (GB, FR).
+    columns:
+      - name: ptw_involvement_key
+        tests: [unique, not_null]
+      - name: country_code
+        tests: [not_null]
+      - name: accident_year
+        tests: [not_null]
+
+  - name: fct_ptw_casualties
+    description: One row per killed/injured PTW rider or passenger (GB, FR).
+    columns:
+      - name: ptw_casualty_key
+        tests: [not_null]
+      - name: severity
+        tests:
+          - accepted_values:
+              arguments:
+                values: [killed, serious, slight]
+
+  - name: fct_ptw_accidents
+    description: >
+      One row per accident involving at least one PTW (GB, FR, DE). Germany joins
+      at this grain only; DE coverage grows 2016->2021 (not all states early on) —
+      do not read DE year-on-year trends without the coverage caveat.
+    columns:
+      - name: ptw_accident_key
+        tests: [unique, not_null]
+      - name: accident_severity
+        tests:
+          - accepted_values:
+              arguments:
+                values: [killed, serious, slight, unharmed]

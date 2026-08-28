@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: bronze
+    database: moto_accidents # UC catalog
+    schema: bronze
+    description: Raw landed government data, all columns as string, lineage columns added.
+    tables:
+      - name: uk_collision
+      - name: uk_casualty
+      - name: uk_vehicle
+      - name: fr_caracteristiques
+      - name: fr_lieux
+      - name: fr_vehicules
+      - name: fr_usagers
+      - name: de_unfallatlas

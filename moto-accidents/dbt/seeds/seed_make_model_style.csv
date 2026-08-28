@@ -1,0 +1,44 @@
+make_model_pattern,style
+%CBR%,sportsbike
+%YZF%,sportsbike
+%GSX-R%,sportsbike
+%NINJA%,sportsbike
+%PANIGALE%,sportsbike
+%RSV4%,sportsbike
+%MT-0%,naked_commuter
+%MT-1%,naked_commuter
+%CB125%,naked_commuter
+%CB500%,naked_commuter
+%CB650%,naked_commuter
+%Z650%,naked_commuter
+%Z900%,naked_commuter
+%SV650%,naked_commuter
+%STREET TRIPLE%,naked_commuter
+%DUKE%,naked_commuter
+%GS%ADVENTURE%,adventure_touring
+%R1200GS%,adventure_touring
+%R1250GS%,adventure_touring
+%AFRICA TWIN%,adventure_touring
+%V-STROM%,adventure_touring
+%TIGER%,adventure_touring
+%TENERE%,adventure_touring
+%VERSYS%,adventure_touring
+%GOLD WING%,touring
+%SPORTSTER%,cruiser
+%BONNEVILLE%,modern_classic
+%REBEL%,cruiser
+%VULCAN%,cruiser
+%PCX%,scooter
+%SH125%,scooter
+%SH150%,scooter
+%NMAX%,scooter
+%XMAX%,maxi_scooter
+%TMAX%,maxi_scooter
+%BURGMAN%,maxi_scooter
+%FORZA%,maxi_scooter
+%VESPA%,scooter
+%PRIMAVERA%,scooter
+%AGILITY%,scooter
+%CRF%,off_road
+%EXC%,off_road
+%WR125%,off_road

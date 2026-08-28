@@ -1,0 +1,25 @@
+version: 2
+
+seeds:
+  - name: seed_uk_vehicle_type
+    description: STATS19 vehicle_type / casualty_type code list with PTW classification.
+    config:
+      column_types:
+        vehicle_type_code: int
+        is_ptw: boolean
+  - name: seed_fr_catv
+    description: BAAC catv code list (incl. pre-2006 historic codes) with PTW classification.
+    config:
+      column_types:
+        catv_code: string # zero-padded in source
+        is_ptw: boolean
+  - name: seed_severity_map
+    description: Per-country severity code -> harmonised severity.
+    config:
+      column_types:
+        source_code: int
+  - name: seed_make_model_style
+    description: >
+      UK generic_make_model LIKE-patterns -> body style. Starter set; grow it using
+      stg_uk__unmapped_models (most frequent unmapped models first). First matching
+      pattern wins.

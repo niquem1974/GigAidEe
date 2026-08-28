@@ -1,0 +1,34 @@
+catv_code,label,is_ptw,ptw_type,capacity_band
+01,Bicyclette,false,,
+02,Cyclomoteur <50cm3,true,moped,le_50
+03,Voiturette,false,,
+04,Scooter immatricule (historique <2006),true,scooter,unknown
+05,Motocyclette (historique <2006),true,motorcycle,unknown
+06,Side-car (historique <2006),true,motorcycle,unknown
+07,VL seul,false,,
+10,VU seul 1.5T<=PTAC<=3.5T,false,,
+13,PL seul 3.5T<PTAC<=7.5T,false,,
+14,PL seul >7.5T,false,,
+15,PL >3.5T + remorque,false,,
+16,Tracteur routier seul,false,,
+17,Tracteur routier + semi-remorque,false,,
+20,Engin special,false,,
+21,Tracteur agricole,false,,
+30,Scooter <50cm3,true,scooter,le_50
+31,Motocyclette >50 et <=125cm3,true,motorcycle,51_125
+32,Scooter >50 et <=125cm3,true,scooter,51_125
+33,Motocyclette >125cm3,true,motorcycle,gt_125
+34,Scooter >125cm3,true,scooter,gt_125
+35,Quad leger <=50cm3,false,,
+36,Quad lourd >50cm3,false,,
+37,Autobus,false,,
+38,Autocar,false,,
+39,Train,false,,
+40,Tramway,false,,
+41,3RM <=50cm3,true,tricycle,le_50
+42,3RM >50cm3 et <=125cm3,true,tricycle,51_125
+43,3RM >125cm3,true,tricycle,gt_125
+50,EDP a moteur,false,,
+60,EDP sans moteur,false,,
+80,Velo a assistance electrique,false,,
+99,Autre vehicule,false,,
