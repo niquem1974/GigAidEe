@@ -1,0 +1,14 @@
+country_code,source_field,source_code,severity,definition_note
+GB,accident_severity,1,killed,Death within 30 days
+GB,accident_severity,2,serious,Includes hospital admission; series break 2016 (CRASH injury-based reporting)
+GB,accident_severity,3,slight,
+GB,casualty_severity,1,killed,Death within 30 days
+GB,casualty_severity,2,serious,Includes hospital admission; series break 2016 (CRASH injury-based reporting)
+GB,casualty_severity,3,slight,
+FR,grav,1,unharmed,
+FR,grav,2,killed,Death within 30 days (since 2005 series)
+FR,grav,3,serious,Hospitalised >24h
+FR,grav,4,slight,
+DE,ukategorie,1,killed,Death within 30 days; accident-level worst outcome
+DE,ukategorie,2,serious,Hospital inpatient; accident-level worst outcome
+DE,ukategorie,3,slight,Accident-level worst outcome

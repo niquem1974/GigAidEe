@@ -1,0 +1,13 @@
+# Copy to ~/.dbt/profiles.yml (local dev) — or rely on Databricks Workflows' dbt
+# task, which generates a profile automatically from the job's warehouse config.
+moto_accidents:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      catalog: moto_accidents
+      schema: silver          # default; models override to silver/gold/reference
+      host: "{{ env_var('DATABRICKS_HOST') }}"          # e.g. adb-xxxx.azuredatabricks.net
+      http_path: "{{ env_var('DATABRICKS_HTTP_PATH') }}" # SQL warehouse HTTP path
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      threads: 4

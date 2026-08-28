@@ -1,0 +1,7 @@
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+profiles.yml
+__pycache__/
+*.pyc
+.env

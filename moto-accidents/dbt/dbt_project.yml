@@ -1,0 +1,27 @@
+name: moto_accidents
+version: "0.1.0"
+require-dbt-version: [">=1.7.0", "<2.0.0"]
+profile: moto_accidents
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  moto_accidents:
+    staging:
+      +materialized: view
+      +schema: silver
+    intermediate:
+      +materialized: view
+      +schema: silver
+    marts:
+      +materialized: table
+      +schema: gold
+
+seeds:
+  moto_accidents:
+    +schema: reference

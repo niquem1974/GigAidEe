@@ -1,0 +1,27 @@
+vehicle_type_code,label,is_ptw,ptw_type,capacity_band,power_source
+-1,Data missing or out of range,false,,,
+1,Pedal cycle,false,,,
+2,Motorcycle 50cc and under,true,moped,le_50,ice
+3,Motorcycle over 50cc and up to 125cc,true,motorcycle,51_125,ice
+4,Motorcycle over 125cc and up to 500cc,true,motorcycle,126_500,ice
+5,Motorcycle over 500cc,true,motorcycle,gt_500,ice
+8,Taxi or private hire car,false,,,
+9,Car,false,,,
+10,Minibus (8-16 passenger seats),false,,,
+11,Bus or coach (17 or more passenger seats),false,,,
+16,Ridden horse,false,,,
+17,Agricultural vehicle,false,,,
+18,Tram,false,,,
+19,Van or goods 3.5 tonnes mgw or under,false,,,
+20,Goods over 3.5t and under 7.5t,false,,,
+21,Goods 7.5 tonnes mgw and over,false,,,
+22,Mobility scooter,false,,,
+23,Electric motorcycle,true,motorcycle,electric,electric
+90,Other vehicle,false,,,
+97,Motorcycle - unknown cc,true,motorcycle,unknown,unknown
+98,Goods vehicle - unknown weight,false,,,
+99,Unknown vehicle type (self reported),false,,,
+103,Motorcycle - scooter (1979-1998),true,scooter,unknown,ice
+104,Motorcycle (1979-1998),true,motorcycle,unknown,ice
+105,Motorcycle - combination (1979-1998),true,motorcycle,unknown,ice
+106,Motorcycle over 125cc (1999-2004),true,motorcycle,gt_125,ice
